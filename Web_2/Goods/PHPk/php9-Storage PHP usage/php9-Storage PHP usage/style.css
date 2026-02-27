@@ -1,0 +1,81 @@
+:root {
+    --primary-button-color: #2196f3;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 2em;
+    background: #e0e0e0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+h1 {
+    margin-bottom: 0.5em;
+}
+
+form.filter-form {
+    margin-bottom: 1em;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+form.filter-form input {
+    padding: 0.4em;
+}
+
+.actions a {
+    margin-right: 10px;
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.actions a:hover {
+    text-decoration: underline;
+}
+
+.add-button {
+    display: inline-block;
+    margin-top: 1em;
+    padding: 0.5em 1em;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.add-button:hover {
+    background: #45a049;
+}
+
+button {
+    padding: 0.4em 1em;
+    border: none;
+    background-color: var(--primary-button-color);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    color: #000;
+}
+
+a {
+    color: #333;
+}
+
+a:hover {
+    color: #0077cc;
+    text-decoration: underline;
+}

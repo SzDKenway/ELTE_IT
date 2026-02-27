@@ -1,0 +1,91 @@
+/*ALL*/
+
+body {
+    background-image: url("../Media/Skins.jpg");
+    background-position: top, bottom !important;
+    position: relative !important;
+    background-origin: border-box;
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    margin: 0 auto;
+ 
+}
+main h1 {
+color: white;
+background-color: black;
+text-align: center;
+margin-left: 5cap;
+margin-right: 5cap;
+
+}
+
+figure figcaption {
+    text-align: center;
+    background-color: rgb(15, 15, 15);
+    padding: 1.5cap;
+}
+
+#Menu figure img {
+    width: 65cap;
+    height: 27cap;
+}
+main a {
+    background-color: rgba(31, 31, 31, 0);
+    padding: 1.5cap;
+}
+main #Report {
+    margin-top: 1%;
+    padding-top: 1cap;
+    padding-bottom: 1cap;
+    text-align: center;
+    background-color: rgb(15, 15, 15);
+}
+footer {
+    color: white;
+    text-align: center;
+    margin-top: 3cap;
+}
+footer {
+    color: white;
+    background-color: black;
+    text-align: center;
+    width: 20%;
+    margin: auto;
+    padding-top: 2%;
+    padding-bottom: 1%;
+    margin-top: 2cap;
+    margin-bottom: 2cap;
+}
+@media print{
+    body, h1, h2, h3, h4, ul, li, p, strong, cite, em, b{
+        color:black !important;
+        margin: 0 !important;
+    }
+
+    nav{
+        display: none !important;
+    }
+    h1, h2, h3{
+        font-size: 1.4em !important;
+    }
+
+    h4{
+        font-size: 1.2em !important;
+    }
+
+    main, footer{
+        width: 100% !important;
+    
+    }
+
+    .col-12, .col-md-6, .col-lg-6, .row, .container{
+        width: 135% !important;
+        margin: 0 !important;
+    }
+    video{
+        display: none !important;
+    }
+}

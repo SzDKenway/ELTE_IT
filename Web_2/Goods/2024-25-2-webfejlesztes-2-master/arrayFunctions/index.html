@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>JavaScript Array Function Cheatsheet</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1>JavaScript Array Function Cheatsheet</h1>
+
+        <!-- Mutating Methods -->
+        <h2>1. Mutating Methods</h2>
+
+        <!-- push() -->
+        <h3>push()</h3>
+        <p>Adds one or more elements to the end of an array.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                arr.push(4);<br />
+                console.log(arr);
+            </code>
+        </div>
+        <button onclick="pushExample()">Run push()</button>
+        <div class="output" id="push-output"></div>
+
+        <!-- pop() -->
+        <h3>pop()</h3>
+        <p>Removes the last element from an array.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                let removed = arr.pop();<br />
+                console.log(arr);<br />
+                console.log(removed);
+            </code>
+        </div>
+        <button onclick="popExample()">Run pop()</button>
+        <div class="output" id="pop-output"></div>
+
+        <!-- shift() -->
+        <h3>shift()</h3>
+        <p>Removes the first element from an array.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                let removed = arr.shift();<br />
+                console.log(arr);<br />
+                console.log(removed);
+            </code>
+        </div>
+        <button onclick="shiftExample()">Run shift()</button>
+        <div class="output" id="shift-output"></div>
+
+        <!-- unshift() -->
+        <h3>unshift()</h3>
+        <p>Adds one or more elements to the beginning of an array.</p>
+        <div class="code-block">
+            <code>
+                let arr = [2, 3];<br />
+                arr.unshift(1);<br />
+                console.log(arr);
+            </code>
+        </div>
+        <button onclick="unshiftExample()">Run unshift()</button>
+        <div class="output" id="unshift-output"></div>
+
+        <!-- splice() -->
+        <h3>splice()</h3>
+        <p>Adds/removes elements at/from a specified position in an array.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3, 4, 5];<br />
+                let removed = arr.splice(2, 1, 'a');<br />
+                console.log(arr);<br />
+                console.log(removed);
+            </code>
+        </div>
+        <button onclick="spliceExample()">Run splice()</button>
+        <div class="output" id="splice-output"></div>
+
+        <!-- Non-Mutating Methods -->
+        <h2>2. Non-Mutating Methods</h2>
+
+        <!-- slice() -->
+        <h3>slice()</h3>
+        <p>Extracts a section of the array and returns a new array.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3, 4, 5];<br />
+                let sliced = arr.slice(1, 3);<br />
+                console.log(sliced);
+            </code>
+        </div>
+        <button onclick="sliceExample()">Run slice()</button>
+        <div class="output" id="slice-output"></div>
+
+        <!-- concat() -->
+        <h3>concat()</h3>
+        <p>Combines two or more arrays into a new array.</p>
+        <div class="code-block">
+            <code>
+                let arr1 = [1, 2];<br />
+                let arr2 = [3, 4];<br />
+                let combined = arr1.concat(arr2);<br />
+                console.log(combined);
+            </code>
+        </div>
+        <button onclick="concatExample()">Run concat()</button>
+        <div class="output" id="concat-output"></div>
+
+        <!-- map() -->
+        <h3>map()</h3>
+        <p>
+            Creates a new array by applying a function to each element of the array.
+        </p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                let doubled = arr.map(x => x * 2);<br />
+                console.log(doubled);
+            </code>
+        </div>
+        <button onclick="mapExample()">Run map()</button>
+        <div class="output" id="map-output"></div>
+
+        <!-- filter() -->
+        <h3>filter()</h3>
+        <p>
+            Creates a new array with elements that pass the test in the callback
+            function.
+        </p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3, 4];<br />
+                let filtered = arr.filter(x => x % 2 === 0);<br />
+                console.log(filtered);
+            </code>
+        </div>
+        <button onclick="filterExample()">Run filter()</button>
+        <div class="output" id="filter-output"></div>
+
+        <!-- reduce() -->
+        <h3>reduce()</h3>
+        <p>
+            Applies a function against an accumulator and each element in the array to
+            reduce it to a single value.
+        </p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3, 4];<br />
+                let sum = arr.reduce((acc, curr) => acc + curr, 0);<br />
+                console.log(sum);
+            </code>
+        </div>
+        <button onclick="reduceExample()">Run reduce()</button>
+        <div class="output" id="reduce-output"></div>
+
+        <!-- find() -->
+        <h3>find()</h3>
+        <p>
+            Returns the first element that satisfies the provided testing function.
+        </p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3, 4];<br />
+                let found = arr.find(x => x > 2);<br />
+                console.log(found);
+            </code>
+        </div>
+        <button onclick="findExample()">Run find()</button>
+        <div class="output" id="find-output"></div>
+
+        <!-- findIndex() -->
+        <h3>findIndex()</h3>
+        <p>
+            Returns the index of the first element that satisfies the provided testing
+            function.
+        </p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3, 4];<br />
+                let index = arr.findIndex(x => x > 2);<br />
+                console.log(index);
+            </code>
+        </div>
+        <button onclick="findIndexExample()">Run findIndex()</button>
+        <div class="output" id="findIndex-output"></div>
+
+        <!-- Utility Methods -->
+        <h2>3. Utility Methods</h2>
+
+        <!-- forEach() -->
+        <h3>forEach()</h3>
+        <p>Executes a provided function once for each array element.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                arr.forEach(x => console.log(x * 2));
+            </code>
+        </div>
+        <button onclick="forEachExample()">Run forEach()</button>
+        <div class="output" id="forEach-output"></div>
+
+        <!-- includes() -->
+        <h3>includes()</h3>
+        <p>Checks if an array includes a certain element.</p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                let hasTwo = arr.includes(2);<br />
+                console.log(hasTwo);
+            </code>
+        </div>
+        <button onclick="includesExample()">Run includes()</button>
+        <div class="output" id="includes-output"></div>
+
+        <!-- indexOf() -->
+        <h3>indexOf()</h3>
+        <p>
+            Returns the first index of a given element in an array, or -1 if not
+            found.
+        </p>
+        <div class="code-block">
+            <code>
+                let arr = [1, 2, 3];<br />
+                let indexOfTwo = arr.indexOf(2);<br />
+                console.log(indexOfTwo);
+            </code>
+        </div>
+        <button onclick="indexOfExample()">Run indexOf()</button>
+        <div class="output" id="indexOf-output"></div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

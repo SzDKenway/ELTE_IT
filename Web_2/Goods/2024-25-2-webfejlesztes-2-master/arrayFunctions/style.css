@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+}
+
+h1,
+h2 {
+    color: #333;
+}
+
+.code-block {
+    background-color: #efefef;
+    padding: 10px;
+    margin: 10px 0;
+    border-left: 4px solid #4CAF50;
+    font-family: monospace;
+}
+
+.output {
+    background-color: #ddffdd;
+    padding: 10px;
+    border: 1px solid #4CAF50;
+    margin: 5px 0;
+}

@@ -1,0 +1,122 @@
+/* Általános */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #222;
+}
+
+header {
+    background: #282c34;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+nav a {
+    color: #61dafb;
+    text-decoration: none;
+}
+
+main {
+    padding: 1rem;
+}
+
+/* Szűrők */
+#filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+#filters select,
+#filters input,
+#filters button {
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+/* Termékek grid */
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Termék kártya */
+.product {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.product:hover {
+    transform: scale(1.02);
+}
+
+.product-image {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 0.5rem;
+}
+
+.product h3 {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.product p {
+    margin: 0.3rem 0;
+}
+
+.in-stock {
+    color: #2e8b57;
+}
+
+.out-of-stock {
+    color: #b22222;
+}
+
+/* Gombcsoport */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-top: 0.5rem;
+}
+
+.button-group button {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.button-group button:hover {
+    background-color: #0056b3;
+}
+
+.button-group .disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+

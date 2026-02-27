@@ -1,0 +1,39 @@
+.bevasarlo-lista {
+    padding: 1rem;
+    font-family: sans-serif;
+  }
+  
+  .kategoriak {
+    margin-bottom: 2rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 0 4px rgba(0,0,0,0.1);
+  }
+  
+  .kategoriak h2 {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    color: #333;
+  }
+  
+  .termek-sor {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .termek-sor:last-child {
+    border-bottom: none;
+  }
+  
+  .termek-sor > div {
+    width: 23%;
+    text-align: center;
+  }
+
+  .draga{
+    color: red;
+  }
+  

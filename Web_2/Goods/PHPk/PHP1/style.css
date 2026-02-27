@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h3 {
+    color: #444;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+.kategoriak {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.kategoriak h2 {
+    margin-top: 0;
+    color: #007acc;
+    font-size: 1.5em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.termek-sor {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.termek-sor:last-child {
+    border-bottom: none;
+}
+
+.termek-nev, .termek-mennyiseg, .termek-ar, .termek-osszeg {
+    flex: 1;
+    padding: 0 10px;
+}
+
+.termek-nev {
+    font-weight: bold;
+}
+
+.draga {
+    background-color: #ffe5e5;
+    color: #a00000;
+    font-weight: bold;
+}
+
+.bevasarlo-lista {
+    max-width: 800px;
+}

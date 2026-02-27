@@ -1,0 +1,149 @@
+/*ALL*/
+
+body {
+    background-image: url("../Media/Gadgets.jpg");
+
+    
+
+    background-position: top, bottom !important;
+    position: relative !important;
+    background-origin: border-box;
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    background-color: rgba(6, 6, 6, 0.932);
+    width: 80%;
+    margin: 0 auto;
+ 
+}
+/*BACKGROUND*/
+
+body article {
+    padding-top: 10%;
+    padding-left: 10%;
+}
+
+/*header*/
+header{
+    background-color: rgba(12, 12, 12, 0.884); /*header background széle*/
+    margin-bottom: -1%;
+    padding-bottom: 0%;
+    unicode-bidi: unset;
+    position: sticky; top: 0; z-index: 1000;
+}
+header strong {
+    color: black;
+    background-color: rgba(0, 0, 0, 0);;
+}
+/*---------------------------------------------Navbar---------------------------------------------*/
+header .navbar {
+    background-color: rgba(12, 12, 12, 0.884) !important; /*header background*/
+}
+header nav #whole {
+    background-color: rgba(19, 19, 19, 0.884);
+    color: black;
+}
+/*"Home"*/
+body header nav a #main strong{
+    color: rgba(52, 52, 245, 0.863);
+    background-color: rgba(0, 0, 0, 0);
+}
+/*"Home"*/
+body header nav li a strong{
+    color: white;
+    background-color: rgba(0, 0, 0, 0);
+}
+.navbar-nav .nav-link {
+    color: white;
+}
+#main strong{
+    color: white !important;
+}
+.navbar-nav .nav-link:hover strong{
+    color: rgba(73, 73, 230, 0.863) !important; 
+}
+.navbar-nav .nav-link.active strong{
+    color: rgba(73, 73, 230, 0.863); 
+}
+/*---------------------------------------------Navbar---------------------------------------------*/
+
+/*h1*/
+article h1 {
+    color: white !important;
+    font-size: 500%; 
+    text-align: center;
+    background-color: rgba(6, 6, 6, 0.678);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+article.row {background-color: rgba(0, 0, 0, 0);}
+
+article p {
+    color: white;
+}
+
+/*article szöveg*/
+body article h2 {
+    color: white;
+    text-align: center;
+}
+article h3 strong{
+    color: rgb(219, 36, 36) !important;
+    font-family: sans-serif;
+}
+
+article strong cite {
+    color: greenyellow;
+    font-family: monospace;
+    font-size: large;
+}
+strong
+{
+    color: rgb(219, 36, 36);
+}
+ol {
+    color: white;
+}
+footer {
+    color: white;
+    background-color: black;
+    text-align: center;
+    width: 20%;
+    margin: auto;
+    padding-top: 10%;
+    padding-bottom: 1%;
+    margin-top: 2cap;
+    margin-bottom: 2cap;
+}
+@media print{
+    body, h1, h2, h3 strong, h4, ul, li, p, strong, cite, em, b{
+        color:black !important;
+        margin: 0 !important;
+    }
+
+    nav{
+        display: none !important;
+    }
+    h1, h2, h3{
+        font-size: 1.4em !important;
+    }
+
+    h4{
+        font-size: 1.2em !important;
+    }
+
+    main, footer{
+        width: 100% !important;
+    
+    }
+
+    .col-12, .col-md-6, .col-lg-6, .row, .container{
+        width: 135% !important;
+        margin: 0 !important;
+    }
+    video{
+        display: none !important;
+    }
+}

@@ -1,0 +1,6 @@
+[
+    { "name": "Gulyásleves", "type": "leves", "difficulty": "közepes", "time": 90 },
+    { "name": "Rántott sajt", "type": "főétel", "difficulty": "könnyű", "time": 30 },
+    { "name": "Somlói galuska", "type": "desszert", "difficulty": "nehéz", "time": 120 },
+    { "name": "Lencsefőzelék", "type": "főétel", "difficulty": "közepes", "time": 45 }
+]

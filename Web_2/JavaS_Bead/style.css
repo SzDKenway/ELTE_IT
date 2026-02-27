@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f0f1b;
+    color: #eaeaea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 1.2em;
+}
+
+#screen {
+    background: #1a1a2e;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+    width: 100%;
+    max-width: 500px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 20px;
+}
+
+#mainTitle, h2, #h2P {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+    color: #00ffe7;
+    margin-bottom: 20px;
+}
+
+#inputDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#inputDiv label {
+    font-size: 0.9em;
+    color: #b0b0b0;
+}
+
+#inputDiv input,
+#inputDiv select {
+    background: #2a2a3d;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px;
+    color: #eee;
+    font-size: 1em;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+#inputDiv input:focus,
+#inputDiv select:focus {
+    border-color: #00ffe7;
+}
+
+#Start {
+    background: linear-gradient(135deg, #00ffe7, #0075ff);
+    border: none;
+    border-radius: 10px;
+    color: #0f0f1b;
+    font-weight: bold;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.2s ease;
+}
+
+#Start:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 255, 231, 0.5);
+}
+
+#Start:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 255, 231, 0.3);
+}
+
+body {
+    background: black;
+    font-family: monospace;
+    color: #ccc;
+}
+
+#gridtable {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+#gridtable td {
+    width: 64px;
+    height: 64px;
+    border: 2px solid cyan;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 10px;
+    color: white;
+    background: #1f1f2a;
+}
+
+#gridtable td img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+#gridtable td:has(img) {
+    background: white;
+}
+
+#gamestats, #pointdiv, #leaderbdiv {
+    border: 2px solid cyan;
+    padding: 10px;
+    margin: 10px;
+}
+
+#draw {
+    background: rgb(10, 175, 10);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+#gridtable td.selected {
+    background: rgba(0, 255, 231, 0.3);
+    border: 2px solid #00ffe7;
+}

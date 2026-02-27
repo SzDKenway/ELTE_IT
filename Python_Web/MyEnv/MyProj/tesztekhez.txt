@@ -1,0 +1,25 @@
+python manage.py test MyApp.tests.targy_add
+python manage.py test MyApp.tests.targy_delete
+python manage.py test MyApp.tests.test_get_permissions
+python manage.py test MyApp.tests.test_targy_licit
+
+def test_add_game(self):
+	response = self.client.post(reverse("games_add"), {
+		"game": Celeste, 
+		"year": 2018,
+		"genre" : "platformer"
+		"publisher" : "	MattMakesGames"
+	})
+	self.asssertEqual(response.status_code, 302)
+	self.assertTrue(Titles.object.filter(game="Celeste").exists())
+
+class TestTitlesModel(TestCase):
+	def test_titles_string(self):
+		t = Titles.object.create(game="Celeste", year=2018)
+		self.assertEqual(str(t), "Game: Celeste, Year:2018")
+
+	def test_year_validation(self):
+		t = Titles(game="Test", year=1800)
+		with self.assertRaises(ValidationError):
+			t.full_clean()
+	

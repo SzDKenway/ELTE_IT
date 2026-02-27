@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    margin: 5px auto;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 400px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    transition: opacity 0.3s, text-decoration 0.3s;
+}
+
+li.crossed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.item-name {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.price {
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.discounted-price {
+    color: red;
+    font-weight: bold;
+}
+
+.cross-button {
+    background-color: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: #333;
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "username": "kicsikacsa",
+        "email": "kicsi.kacsa@gmail.com",
+        "password": "$2y$10$BCKQNrKFgJ4TQf90Ei2rXuWvcIFM5e3Uf28M01TSseHkqPhPD85om",
+        "is_admin": true
+    },
+    {
+        "username": "kerekkrumpi",
+        "email": "kk@krumpli.com",
+        "password": "$2y$10$j9TsWXhE.nfhrPUNtBUbBe5P7g.3roZZdXEKe7Op98wSUSkWLDCzS",
+        "is_admin": false
+    },
+    {
+        "username": "cicamica",
+        "email": "cicus@gmail.com",
+        "password": "$2y$10$TZXe08GNZIMG5IzylN6yLOUzxbO86rAys4WGI0ATSPsUkLB6rdAV6",
+        "is_admin": false
+    },
+    {
+        "username": "Ott\u00f3",
+        "email": "otto.komolyan@gmail.com",
+        "password": "$2y$10$u9C7Sq49R5K6Sooah5J7qOjlvH4M7wX8UMnEnrrEFKbXzpsOhEw3O",
+        "is_admin": false
+    },
+    {
+        "username": "NotAZombie",
+        "email": "boxewe7990@3dboxer.com",
+        "password": "$2y$10$cDe\/qqydvxIYGSnv5cys3uEabAd\/32e0EdfBjksDll9K7ejC03Fxq",
+        "is_admin": true
+    },
+    {
+        "username": "almacska",
+        "email": "alma.fa@gyumik.hu",
+        "password": "$2y$10$mBNo9hTmhHy.2EcLnFPB3uRoNSOQS7PZ\/4yTO8vRRwID5TdL.EQim",
+        "is_admin": true
+    }
+]

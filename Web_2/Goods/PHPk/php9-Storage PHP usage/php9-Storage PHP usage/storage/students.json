@@ -1,0 +1,73 @@
+{
+    "68271f2118c69": {
+        "id": "68271f2118c69",
+        "name": "Heidi Klum",
+        "grade": "7",
+        "class": "D",
+        "subject": "Math",
+        "diligence": "1"
+    },
+    "68271f2118c9b": {
+        "name": "Sherry Sanchez",
+        "grade": 2,
+        "class": "D",
+        "subject": "Art",
+        "diligence": 3
+    },
+    "68271f2118c9c": {
+        "name": "Rhonda Lawrence",
+        "grade": 1,
+        "class": "D",
+        "subject": "Biology",
+        "diligence": 1
+    },
+    "68271f2118c9d": {
+        "name": "Brittany Perry",
+        "grade": 12,
+        "class": "B",
+        "subject": "Art",
+        "diligence": 1
+    },
+    "68271f2118c9e": {
+        "name": "Beverly Carroll",
+        "grade": 4,
+        "class": "D",
+        "subject": "Biology",
+        "diligence": 5
+    },
+    "68271f2118c9f": {
+        "name": "Andy Castro",
+        "grade": 11,
+        "class": "B",
+        "subject": "History",
+        "diligence": 3
+    },
+    "68271f2118ca0": {
+        "name": "Ralph Wood",
+        "grade": 3,
+        "class": "B",
+        "subject": "History",
+        "diligence": 5
+    },
+    "68271f2118ca1": {
+        "name": "Richard Black",
+        "grade": 11,
+        "class": "B",
+        "subject": "Math",
+        "diligence": 2
+    },
+    "68271f2118ca2": {
+        "name": "Glenda Gregory",
+        "grade": 2,
+        "class": "A",
+        "subject": "Biology",
+        "diligence": 3
+    },
+    "68271f2118ca3": {
+        "name": "Arlene Holland",
+        "grade": 5,
+        "class": "C",
+        "subject": "History",
+        "diligence": 4
+    }
+}
